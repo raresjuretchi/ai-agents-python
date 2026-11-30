@@ -77,7 +77,7 @@ All tests use scripted or fake providers, so they run offline.
 A scheduled workflow checks the pinned dependencies once a week at a random time, bumps them when the tests still pass and records the result in [MAINTENANCE.md](MAINTENANCE.md).
 
 <!-- maintenance:start -->
-**Last maintenance:** 2026-11-28 · Updated anthropic 2.12.0 → 2.14.0, openai 3.57.0 → 3.60.0 · tests ✅ 12 passed
+**Last maintenance:** 2026-11-30 · All 4 pinned packages current · tests ✅ 12 passed
 <!-- maintenance:end -->
 
 ## License
