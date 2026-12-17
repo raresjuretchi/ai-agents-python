@@ -4,6 +4,7 @@ Updated automatically once a week by the *Weekly maintenance* workflow.
 
 | Date | Dependencies | Tests |
 |---|---|---|
+| 2026-12-17 | Updated anthropic 2.20.0 → 2.22.0, openai 3.66.0 → 3.72.0 | ✅ 12 passed |
 | 2026-12-11 | Updated anthropic 2.14.0 → 2.20.0, openai 3.60.0 → 3.66.0 | ✅ 12 passed |
 | 2026-11-30 | All 4 pinned packages current | ✅ 12 passed |
 | 2026-11-28 | Updated anthropic 2.12.0 → 2.14.0, openai 3.57.0 → 3.60.0 | ✅ 12 passed |
