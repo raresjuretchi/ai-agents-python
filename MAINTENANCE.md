@@ -4,6 +4,7 @@ Updated automatically once a week by the *Weekly maintenance* workflow.
 
 | Date | Dependencies | Tests |
 |---|---|---|
+| 2026-12-29 | Updated anthropic 2.24.0 → 2.25.0, openai 3.74.1 → 3.76.1, python-dotenv 1.2.4 → 1.2.5 | ✅ 12 passed |
 | 2026-12-22 | Updated anthropic 2.22.0 → 2.24.0, openai 3.72.0 → 3.74.1 | ✅ 12 passed |
 | 2026-12-17 | Updated anthropic 2.20.0 → 2.22.0, openai 3.66.0 → 3.72.0 | ✅ 12 passed |
 | 2026-12-11 | Updated anthropic 2.14.0 → 2.20.0, openai 3.60.0 → 3.66.0 | ✅ 12 passed |
